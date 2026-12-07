@@ -32,11 +32,12 @@ Estilo inspirado na estética **Y2K**: cores vibrantes, sombras duras, cantos ar
 ## Funcionalidades
 
 - **Início:** apresentação da marca, faixa animada, produtos em destaque e resumo do processo.
-- **Coleção:** filtro por categoria (Bracelete, Cuff, Kit) e ordenação por preço.
+- **Preços:** peças únicas de R$ 11 a R$ 20, kits com 3 peças e peças personalizadas até R$ 30.
+- **Coleção:** filtro por categoria (Bracelete, Cuff, Chaveiro, Kit) e ordenação por preço.
 - **Página de produto:** galeria de fotos, descrição, quantidade e sugestões de outras peças.
 - **Personalize:** o cliente escolhe cor, largura, estampa, acabamento e nome gravado, com prévia em tempo real e preço calculado.
 - **Bag:** adicionar, aumentar, diminuir e remover itens, com total atualizado. A bag é guardada no navegador.
-- **Checkout:** formulário com validação, frete (grátis acima de R$ 120,00), cupom `REPOP10` e confirmação de pedido fictício.
+- **Checkout:** formulário com validação, frete (grátis acima de R$ 60,00), cupom `REPOP10` e confirmação de pedido fictício.
 - **Do Descarte ao Destaque:** o processo de produção em 6 etapas.
 - **Sobre:** missão, visão e valores.
 - **Contato:** formulário simulado e perguntas frequentes.
@@ -54,6 +55,21 @@ Estilo inspirado na estética **Y2K**: cores vibrantes, sombras duras, cantos ar
 
 ---
 
+## Como executar localmente
+
+1. Baixe o arquivo `index.html`.
+2. Abra-o com um clique duplo no navegador.
+
+Não é preciso instalar nada nem rodar servidor.
+
+## Como atualizar o site
+
+1. No repositório, abra o `index.html` e clique no ícone de lápis (ou envie o arquivo novamente com o mesmo nome).
+2. Faça o **Commit changes**.
+3. Aguarde de 1 a 3 minutos para o GitHub Pages republicar.
+
+---
+
 ## Estrutura do repositório
 
 ```
@@ -68,10 +84,10 @@ repop/
 
 Este projeto foi criado para apresentar, de forma prática, o modelo de negócio da RE•POP: produto, público jovem, proposta de valor sustentável, canal de vendas digital, precificação e experiência de compra.
 
-- **Autora:** _(Lannai Gabrielly)_
+- **Autora:** _(escreva seu nome)_
 - **Curso:** Gestão Administrativa
-- **Instituição:** _(Instituto de Formação Profissional - IFP)_
-- **Orientador(a):** _(Soan Fernandes)_
+- **Instituição:** _(escreva o nome da instituição)_
+- **Orientador(a):** _(escreva o nome)_
 - **Ano:** 2026
 
 ---
