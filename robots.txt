@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lannaigabrielly8-dot.github.io/repop/sitemap.xml
